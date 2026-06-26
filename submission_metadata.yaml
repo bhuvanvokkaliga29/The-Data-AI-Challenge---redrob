@@ -1,0 +1,43 @@
+team_name: "Trust Builders"primary_contact:
+  name: "Agent"
+  email: "agent@antigravity.ai"
+  phone: "+91-9876543210"
+
+team_members:
+  - name: "Agent"
+    email: "agent@antigravity.ai"
+    role: "ML Engineer"
+
+github_repo: "https://github.com/bhuvanvokkaliga29/The-Data-AI-Challenge---redrob"
+sandbox_link: "https://huggingface.co/spaces/antigravity/redrob-ranker"
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./team_trust_builders.csv"
+
+compute:
+  platform: "Windows Desktop"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11.4"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "Gemini"
+
+ai_usage_summary: |
+  Used Gemini to fully architect the solution, write the ranking script, analyze the schema, and produce the artifacts.
+
+methodology_summary: |
+  We used a fast, highly-optimized rule-based and heuristics engine that relies on TF-IDF style keyword scoring combined with severe penalties for known anti-patterns. 
+  Our method completely avoids LLMs at runtime to comfortably meet the <5 min CPU inference constraints on the 100k candidate pool.
+  Disqualifiers penalize career-long consultants, title-chasers, pure researchers, and honeypot traps (like impossible tenure dates). 
+  We extract keywords mapped tightly to the JD (like "pinecone", "sentence-transformers", "ndcg") and multiply scores using behavioral indicators like recruiter response rates.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
